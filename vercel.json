@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd client && npm install && npm run build",
+  "outputDirectory": "client/dist",
+  "rewrites": [
+    { "source": "/generate", "destination": "/api/generate" },
+    { "source": "/compare",  "destination": "/api/compare" },
+    { "source": "/refine",   "destination": "/api/refine" }
+  ]
+}
